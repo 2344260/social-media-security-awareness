@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Social Media Security Awareness</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Social Media Security Awareness</h1>
+    <p class="tagline">Learn best practices and test your knowledge with a quick quiz.</p>
+  </header>
+
+  <main class="container">
+    <section id="learning">
+      <h2>Key Topics</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Password Hygiene</h3>
+          <p>Use long, unique passwords and a password manager. Turn on multi-factor authentication where possible.</p>
+        </article>
+        <article class="card">
+          <h3>Privacy Settings</h3>
+          <p>Review who can see your posts and personal details. Limit data shared with third-party apps.</p>
+        </article>
+        <article class="card">
+          <h3>Phishing Awareness</h3>
+          <p>Be cautious with links, messages from unknown senders, and urgent requests for credentials.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="quiz-section">
+      <h2>Quick Awareness Quiz</h2>
+      <div id="quiz-container">
+        <div id="quiz-intro">
+          <label for="username">Your name (optional):</label>
+          <input id="username" placeholder="Enter name to save score (optional)" />
+          <p>This short quiz has 6 questions. You'll get a score and suggestions.</p>
+          <button id="start-btn" class="btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz" class="hidden">
+          <div id="question-area">
+            <p id="progress"></p>
+            <h3 id="question-text"></h3>
+            <div id="answers"></div>
+          </div>
+          <div class="quiz-controls">
+            <button id="next-btn" class="btn">Next</button>
+          </div>
+        </div>
+
+        <div id="results" class="hidden">
+          <h3>Results</h3>
+          <p id="score-text"></p>
+          <p id="advice"></p>
+          <button id="retry-btn" class="btn">Retry</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Developed as a student project — follow best practices and protect your accounts.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
